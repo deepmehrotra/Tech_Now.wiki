@@ -1,0 +1,29 @@
+Welcome to the Tech_Now wiki!
+
+# Tech_Now
+Documentation and general PDA 
+
+###SOREF
+System of Records for Export Fair
+
+Tech Hooks-
+1.https://www.npmjs.com/package/nativescript-imagepicker 
+For inputting image of VC while creating enquiries.
+
+
+Plan:
+By Dec
+1.Basic layout - CRUD operations on JSON-Server
+2.Screens ready : 
+3. Pic upload ready
+4. Barcode scanner functionality
+
+Rest services:
+1.Consume images
+2.Setup backend 
+3.If done in time dpeloy on cloud
+
+
+
+Timelines :
+
